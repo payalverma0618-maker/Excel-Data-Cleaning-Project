@@ -27,5 +27,13 @@ Payal Verma
 
 Aspiring Business Analyst | Excel | Power BI | Data Analytics
 
+## Project Screenshots
+
+### Original Dataset
+![Original Dataset](Screenshot%202026-12-26%20182943.png)
+
+### Cleaned Dataset
+![Cleaned Dataset](Screenshot%202026-12-26%20184006.png)
+
 
 
